@@ -1598,8 +1598,12 @@
                 <select id="map-old-price" class="select map-select"></select>
               </div>
               <div class="field">
-                <label for="map-code">Articol / Cod produs</label>
+                <label for="map-code">Articol produs</label>
                 <select id="map-code" class="select map-select"></select>
+              </div>
+              <div class="field">
+                <label for="map-barcode">Cod de bare / Cod (pt. scanner)</label>
+                <select id="map-barcode" class="select map-select"></select>
               </div>
               <div class="field">
                 <label for="map-origin">Țara de origine</label>
@@ -1978,7 +1982,7 @@
   </div>
 
   <!-- Optional baked configuration when manager exports app for colleagues -->
-  <script id="baked-store-config" type="application/json">{"bakedAt":1796030782472,"branchFilter":"both","globalStyle":"standard","sizePreset":"standard","settings":{"storeName":"BunicaShop","companyName":"Holding Start Consulting SRL","addrZelinski":"str. N. Zelinski, Chișinău","addrTestemitanu":"str. N. Testemițanu, Chișinău","bannerText":"PREȚ UNIC","unitLabel":"1 BUC","currency":"MDL","defaultOrigin":"Republica Moldova","date":"30.11.2026","bothMode":"combined","showOrigin":true,"showCompany":true,"showBarcode":true,"showDate":true,"showAddress":true,"showCutlines":true,"showDiscount":true,"uppercase":true,"showBani":false},"products":[{"id":"p1","name":"Lapte pasteurizat JLC 2,5% 1L","price":22,"packQty":1,"oldPrice":26,"origin":"Republica Moldova","code":"4840022001014","copies":1,"style":"inherit","branch":"both","selected":true},{"id":"p2","name":"Apă minerală Dorna Carbogazoasă 1,5L","price":14,"packQty":1,"oldPrice":19,"origin":"România","code":"5941199002418","copies":1,"style":"inherit","branch":"both","selected":true},{"id":"p3","name":"Ulei floarea-soarelui Floris rafinat 1L","price":33,"packQty":1,"oldPrice":null,"origin":"Republica Moldova","code":"4840147000125","copies":1,"style":"inherit","branch":"zelinski","selected":true},{"id":"p4","name":"Cafea solubilă Jacobs Monarch 190g","price":140,"packQty":1,"oldPrice":175,"origin":"Germania","code":"8711000530276","copies":1,"style":"inherit","branch":"both","selected":true},{"id":"p5","name":"Ciocolată Bucuria Lapte & Alune 90g (bax 12 buc)","price":228,"packQty":12,"oldPrice":null,"origin":"Republica Moldova","code":"4840014003811","copies":1,"style":"inherit","branch":"testemitanu","selected":true},{"id":"p6","name":"Pâine Franzeluta Botanica feliată 500g","price":10,"packQty":1,"oldPrice":null,"origin":"Republica Moldova","code":"4840001001158","copies":1,"style":"inherit","branch":"both","selected":true}],"catalog":{"4840022001014":{"name":"Lapte pasteurizat JLC 2,5% 1L","price":22,"packQty":1,"oldPrice":26,"origin":"Republica Moldova","code":"4840022001014","style":"inherit","branch":"both"},"5941199002418":{"name":"Apă minerală Dorna Carbogazoasă 1,5L","price":14,"packQty":1,"oldPrice":19,"origin":"România","code":"5941199002418","style":"inherit","branch":"both"},"4840147000125":{"name":"Ulei floarea-soarelui Floris rafinat 1L","price":33,"packQty":1,"oldPrice":null,"origin":"Republica Moldova","code":"4840147000125","style":"inherit","branch":"zelinski"},"8711000530276":{"name":"Cafea solubilă Jacobs Monarch 190g","price":140,"packQty":1,"oldPrice":175,"origin":"Germania","code":"8711000530276","style":"inherit","branch":"both"},"4840014003811":{"name":"Ciocolată Bucuria Lapte & Alune 90g (bax 12 buc)","price":228,"packQty":12,"oldPrice":null,"origin":"Republica Moldova","code":"4840014003811","style":"inherit","branch":"testemitanu"},"4840001001158":{"name":"Pâine Franzeluta Botanica feliată 500g","price":10,"packQty":1,"oldPrice":null,"origin":"Republica Moldova","code":"4840001001158","style":"inherit","branch":"both"}}}</script>
+  <script id="baked-store-config" type="application/json">{"bakedAt":1796033594689,"branchFilter":"both","globalStyle":"standard","sizePreset":"standard","settings":{"storeName":"BunicaShop","companyName":"Holding Start Consulting SRL","addrZelinski":"str. N. Zelinski, Chișinău","addrTestemitanu":"str. N. Testemițanu, Chișinău","bannerText":"PREȚ UNIC","unitLabel":"1 BUC","currency":"MDL","defaultOrigin":"Republica Moldova","date":"30.11.2026","bothMode":"combined","showOrigin":true,"showCompany":true,"showBarcode":true,"showDate":true,"showAddress":true,"showCutlines":true,"showDiscount":true,"uppercase":true,"showBani":false},"products":[{"id":"p1","name":"Lapte pasteurizat JLC 2,5% 1L","price":22,"packQty":1,"oldPrice":26,"origin":"Republica Moldova","code":"4840022001014","copies":1,"style":"inherit","branch":"both","selected":true},{"id":"p2","name":"Apă minerală Dorna Carbogazoasă 1,5L","price":14,"packQty":1,"oldPrice":19,"origin":"România","code":"5941199002418","copies":1,"style":"inherit","branch":"both","selected":true},{"id":"p3","name":"Ulei floarea-soarelui Floris rafinat 1L","price":33,"packQty":1,"oldPrice":null,"origin":"Republica Moldova","code":"4840147000125","copies":1,"style":"inherit","branch":"zelinski","selected":true},{"id":"p4","name":"Cafea solubilă Jacobs Monarch 190g","price":140,"packQty":1,"oldPrice":175,"origin":"Germania","code":"8711000530276","copies":1,"style":"inherit","branch":"both","selected":true},{"id":"p5","name":"Ciocolată Bucuria Lapte & Alune 90g (bax 12 buc)","price":228,"packQty":12,"oldPrice":null,"origin":"Republica Moldova","code":"4840014003811","copies":1,"style":"inherit","branch":"testemitanu","selected":true},{"id":"p6","name":"Pâine Franzeluta Botanica feliată 500g","price":10,"packQty":1,"oldPrice":null,"origin":"Republica Moldova","code":"4840001001158","copies":1,"style":"inherit","branch":"both","selected":true}],"catalog":{"4840022001014":{"name":"Lapte pasteurizat JLC 2,5% 1L","price":22,"packQty":1,"oldPrice":26,"origin":"Republica Moldova","code":"4840022001014","barcode":"","style":"inherit","branch":"both"},"5941199002418":{"name":"Apă minerală Dorna Carbogazoasă 1,5L","price":14,"packQty":1,"oldPrice":19,"origin":"România","code":"5941199002418","barcode":"","style":"inherit","branch":"both"},"4840147000125":{"name":"Ulei floarea-soarelui Floris rafinat 1L","price":33,"packQty":1,"oldPrice":null,"origin":"Republica Moldova","code":"4840147000125","barcode":"","style":"inherit","branch":"zelinski"},"8711000530276":{"name":"Cafea solubilă Jacobs Monarch 190g","price":140,"packQty":1,"oldPrice":175,"origin":"Germania","code":"8711000530276","barcode":"","style":"inherit","branch":"both"},"4840014003811":{"name":"Ciocolată Bucuria Lapte & Alune 90g (bax 12 buc)","price":228,"packQty":12,"oldPrice":null,"origin":"Republica Moldova","code":"4840014003811","barcode":"","style":"inherit","branch":"testemitanu"},"4840001001158":{"name":"Pâine Franzeluta Botanica feliată 500g","price":10,"packQty":1,"oldPrice":null,"origin":"Republica Moldova","code":"4840001001158","barcode":"","style":"inherit","branch":"both"}}}</script>
 
   <script>
   (() => {
@@ -2039,18 +2043,20 @@
     function indexCatalogInto(catalogObj, list) {
       if (!catalogObj || typeof catalogObj !== 'object' || !Array.isArray(list)) return catalogObj;
       list.forEach(p => {
-        const key = normalizeScanCode(p && p.code);
-        if (!key || !p.name) return;
-        catalogObj[key] = {
+        if (!p || !p.name) return;
+        const entry = {
           name: p.name,
           price: p.price,
           packQty: p.packQty || 1,
           oldPrice: p.oldPrice ?? null,
           origin: p.origin || '',
-          code: String(p.code).trim(),
+          code: String(p.code || '').trim(),
+          barcode: String(p.barcode || '').trim(),
           style: p.style || 'inherit',
           branch: p.branch || 'both'
         };
+        const keys = [normalizeScanCode(p.code), normalizeScanCode(p.barcode)].filter(Boolean);
+        keys.forEach(k => { catalogObj[k] = entry; });
       });
       return catalogObj;
     }
@@ -2718,7 +2724,7 @@
         'dorna', 'borsec', 'bucovina', 'aqua carpatica', 'zuzu', 'napolact', 'albalact', 'delaco', 'covalact', 'cris-tim', 'cristim',
         'aldis', 'caroli', 'scandia', 'bucegi', 'pate ardealul', 'ardealul', 'boromir', 'baneasa', 'pambac', 'unisol', 'spornic', 'argus',
         'frutti fresh', 'giusto', 'ursus', 'timisoreana', 'ciuc', 'bergenbier', 'murfatlar', 'jidvei', 'cotnari', 'recas', 'poiana',
-        'magura', 'kandia', 'alka', 'rostar', 'farmec', 'gerovital', 'dero', 'raraul', 'mandy', 'siblou', 'dobra', 'eugenia', 'fagaras', 'raureni'
+        'magura', 'kandia', 'alka', 'rostar', 'farmec', 'gerovital', 'dero', 'raraul', 'mandy', 'siblou', 'dobra', 'eugenia', 'fagaras', 'raureni', 'heinner'
       ]],
       ['Ucraina', [
         'roshen', 'рошен', 'konti', 'конти', 'avk', 'авк', 'chumak', 'чумак', 'torchin', 'торчин', 'veres', 'верес', 'sandora', 'сандора',
@@ -2911,15 +2917,32 @@
 
     const HEADER_PATTERNS = {
       name: [/denumir/, /produs/, /nomencl/, /marfa/, /descrier/, /poziti/, /titlu/, /nume/, /name/, /product/, /item/, /title/, /desc/, /наимен/, /товар/, /номенкл/, /назван/, /позиц/, /тмц/, /продукт/, /описан/],
-      price: [/pret.*mdl/, /цена.*mdl/, /\bmdl\b/, /pret.*lei/, /\blei\b/, /pret.*vanz/, /pret.*raft/, /pret.*final/, /pret.*unic/, /pret.*buc/, /pret.*tva/, /цена.*розн/, /розн.*цена/, /розн/, /отпуск/, /цена.*ндс/, /pret/, /price/, /цена/, /прайс/, /стоим/, /cost/, /suma/, /valoar/],
-      oldPrice: [/vechi/, /old/, /anterior/, /старая/, /reduc/, /promo/],
+      price: [/^pret\s*,?\s*l\.?$/, /pret.*mdl/, /цена.*mdl/, /\bmdl\b/, /pret.*lei/, /pret\s*,\s*l\b/, /\blei\b/, /pret.*vanz/, /pret.*raft/, /pret.*final/, /pret.*unic/, /pret.*buc/, /pret.*tva/, /цена.*розн/, /розн.*цена/, /розн/, /отпуск/, /цена.*ндс/, /^pret\b/, /pret/, /price/, /цена/, /прайс/, /стоим/, /suma/, /valoar/],
+      oldPrice: [/vechi/, /\bold\b/, /anterior/, /старая/, /reduc/, /promo/],
       pack: [/buc.*amb/, /ambal/, /cantit/, /^buc\b/, /pack/, /qty/, /колич/, /упак/, /в\s*упак/, /^шт\b/],
       origin: [/tara/, /origin/, /provenien/, /producat/, /country/, /страна/, /происхож/, /производ/],
-      code: [/articol/, /^art\.?\b/, /артик/, /^арт\.?\b/, /cod.*bar/, /barcode/, /^cod\b/, /\bcod\b/, /bare/, /ean/, /sku/, /штрих/, /\bкод\b/],
-      branch: [/filial/, /adres/, /magaz/, /store/, /branch/, /магазин/, /адрес/],
+      code: [/articol/, /^art\.?\b/, /артик/, /^арт\.?\b/, /sku/],
+      barcode: [/cod.*bar/, /barcode/, /штрих/, /bare/, /\bean\b/, /^cod\b/, /\bcod\b/, /\bкод\b/],
+      branch: [/filial/, /adres/, /magaz/, /locul.*vanz/, /store/, /branch/, /магазин/, /адрес/],
       copies: [/copii/, /exempl/, /tipar/, /copies/]
     };
-    const NON_RETAIL_PRICE_HEADER = /vechi|old|anterior|старая|achizit|intrar|закуп|себест|\beur\b|\busd\b|\bron\b/i;
+    const NON_RETAIL_PRICE_HEADER = /vechi|old|anterior|старая|achizit|intrar|закуп|себест|de\s*cost|pretul\s*de\s*cost|cost\s*,?\s*%|\bcost\b|\bsold\b|\bstoc\b|\beur\b|\busd\b|\bron\b/i;
+
+    function detectTipColumn(header) {
+      if (!Array.isArray(header)) return -1;
+      return header.findIndex(h => /^tip$|^type$|^тип$/.test(h));
+    }
+
+    function isGroupOrSummaryRow(row, tipIdx) {
+      if (!row || !row.length) return true;
+      if (tipIdx >= 0) {
+        const tipVal = normHeaderText(row[tipIdx]);
+        if (tipVal === 'grup' || tipVal === 'group' || tipVal === 'группа' || tipVal === 'folder') return true;
+      }
+      const firstNonEmpty = String(row.find(v => String(v || '').trim()) || '').trim();
+      if (/^grup\s*:/i.test(firstNonEmpty) || /^total\b/i.test(firstNonEmpty) || /^итого\b/i.test(firstNonEmpty)) return true;
+      return false;
+    }
 
     function detectHeaderRow(rows) {
       let bestRow = -1, bestScore = 0;
@@ -2945,15 +2968,19 @@
       return -1;
     }
 
-    function analyzeColumns(rows, dataStartRow) {
+    function analyzeColumns(rows, dataStartRow, tipIdx = -1) {
       const colCount = rows[0] ? rows[0].length : 0;
-      const sample = rows.slice(dataStartRow, dataStartRow + 40);
+      const sample = [];
+      for (let r = dataStartRow; r < rows.length && sample.length < 200; r++) {
+        if (!isGroupOrSummaryRow(rows[r], tipIdx)) sample.push(rows[r]);
+      }
+      const effectiveSample = sample.length ? sample : rows.slice(dataStartRow, dataStartRow + 60);
       const stats = [];
       for (let c = 0; c < colCount; c++) {
-        let nonEmpty = 0, letterCount = 0, barcodeCount = 0, priceCount = 0, mdlCount = 0, decimalCount = 0, totalLen = 0;
+        let nonEmpty = 0, letterCount = 0, barcodeCount = 0, priceCount = 0, posPriceCount = 0, mdlCount = 0, decimalCount = 0, totalLen = 0;
         const uniq = new Set(), seqNums = [];
-        for (let r = 0; r < sample.length; r++) {
-          const val = String((sample[r] && sample[r][c]) || '').trim();
+        for (let r = 0; r < effectiveSample.length; r++) {
+          const val = String((effectiveSample[r] && effectiveSample[r][c]) || '').trim();
           if (!val) continue;
           nonEmpty++; totalLen += val.length; uniq.add(val);
           const isPrice = isPriceLikeValue(val);
@@ -2966,6 +2993,7 @@
           if (isPrice) {
             priceCount++;
             const num = parseNum(val);
+            if (Number.isFinite(num) && num > 0) posPriceCount++;
             if (!Number.isInteger(num)) decimalCount++;
             if (Number.isInteger(num) && num <= 1000) seqNums.push(num);
           }
@@ -2974,65 +3002,90 @@
         const letterRatio = nonEmpty ? letterCount / nonEmpty : 0;
         const barcodeRatio = nonEmpty ? barcodeCount / nonEmpty : 0;
         const priceRatio = nonEmpty ? priceCount / nonEmpty : 0;
+        const posPriceRatio = nonEmpty ? posPriceCount / nonEmpty : 0;
         const mdlRatio = nonEmpty ? mdlCount / nonEmpty : 0;
         const decimalRatio = priceCount ? decimalCount / priceCount : 0;
         const avgLen = nonEmpty ? totalLen / nonEmpty : 0;
         const uniqRatio = nonEmpty ? uniq.size / nonEmpty : 0;
         const textScore = letterRatio >= 0.25 ? (letterRatio * 100) + Math.min(avgLen, 45) * 1.6 + (uniqRatio * 20) - (avgLen <= 3.5 ? 40 : 0) : 0;
-        stats.push({ c, nonEmpty, letterRatio, barcodeRatio, priceRatio, mdlRatio, decimalRatio, avgLen, isSequential, textScore });
+        stats.push({ c, nonEmpty, letterRatio, barcodeRatio, priceRatio, posPriceRatio, mdlRatio, decimalRatio, avgLen, isSequential, textScore });
       }
       return stats;
     }
 
     function autoDetectMapping(rows) {
-      if (!rows.length) return { headerRowIdx: -1, dataStartRow: 0, nameIdx: 0, priceIdx: 1, oldPriceIdx: -1, packIdx: -1, originIdx: -1, codeIdx: -1, branchIdx: -1, copiesIdx: -1 };
+      if (!rows.length) return { headerRowIdx: -1, dataStartRow: 0, tipIdx: -1, nameIdx: 0, priceIdx: 1, oldPriceIdx: -1, packIdx: -1, originIdx: -1, codeIdx: -1, barcodeIdx: -1, branchIdx: -1, copiesIdx: -1 };
       const headerRowIdx = detectHeaderRow(rows);
       const dataStartRow = headerRowIdx >= 0 ? Math.min(headerRowIdx + 1, rows.length - 1) : 0;
       const header = headerRowIdx >= 0 ? rows[headerRowIdx].map(normHeaderText) : [];
-      const stats = analyzeColumns(rows, dataStartRow);
+      const tipIdx = detectTipColumn(header);
+      const stats = analyzeColumns(rows, dataStartRow, tipIdx);
+
+      // Handle merged headers (e.g. iiko/1C: A2:B2 = 'Denumire' where A is empty icon col and B has the real data!)
+      const shiftMergedCol = (idx) => {
+        if (idx < 0 || idx + 1 >= stats.length) return idx;
+        const curEmpty = !stats[idx] || stats[idx].nonEmpty === 0;
+        const nextBlankHeader = !header[idx + 1];
+        const nextPopulated = stats[idx + 1] && stats[idx + 1].nonEmpty > 0;
+        if (curEmpty && nextBlankHeader && nextPopulated) return idx + 1;
+        return idx;
+      };
+
       const findByHeader = (patterns, exclude = new Set(), skipFilter = null) => {
         if (headerRowIdx < 0) return -1;
         for (const p of patterns) {
-          const idx = header.findIndex((h, i) => !exclude.has(i) && p.test(h) && (!skipFilter || !skipFilter(h, i)));
-          if (idx !== -1) return idx;
+          for (let i = 0; i < header.length; i++) {
+            if (!p.test(header[i])) continue;
+            const resolved = shiftMergedCol(i);
+            if (exclude.has(resolved)) continue;
+            if (skipFilter && skipFilter(header[i], resolved)) continue;
+            return resolved;
+          }
         }
         return -1;
       };
 
       let codeIdx = findByHeader(HEADER_PATTERNS.code);
-      if (codeIdx === -1) {
-        const bc = stats.filter(s => s.barcodeRatio >= 0.5).sort((a, b) => b.barcodeRatio - a.barcodeRatio || b.avgLen - a.avgLen)[0];
-        if (bc) codeIdx = bc.c;
+      let barcodeIdx = findByHeader(HEADER_PATTERNS.barcode, new Set(codeIdx >= 0 ? [codeIdx] : []));
+      if (barcodeIdx === -1) {
+        const bc = stats.filter(s => s.c !== codeIdx && s.barcodeRatio >= 0.5).sort((a, b) => b.barcodeRatio - a.barcodeRatio || b.avgLen - a.avgLen)[0];
+        if (bc) barcodeIdx = bc.c;
+      }
+      if (codeIdx === -1 && barcodeIdx >= 0) {
+        codeIdx = barcodeIdx;
+        barcodeIdx = -1;
       }
 
-      let nameIdx = findByHeader(HEADER_PATTERNS.name, new Set(codeIdx >= 0 ? [codeIdx] : []));
-      const bestText = stats.filter(s => s.c !== codeIdx && s.textScore > 0).sort((a, b) => b.textScore - a.textScore)[0];
+      const codeExclude = new Set([codeIdx, barcodeIdx].filter(i => i >= 0));
+      let nameIdx = findByHeader(HEADER_PATTERNS.name, codeExclude);
+      const bestText = stats.filter(s => !codeExclude.has(s.c) && s.c !== tipIdx && s.textScore > 0).sort((a, b) => b.textScore - a.textScore)[0];
       if (nameIdx === -1 || (stats[nameIdx] && stats[nameIdx].letterRatio < 0.15 && bestText)) nameIdx = bestText ? bestText.c : 0;
 
-      const usedForPrice = new Set([nameIdx]);
-      if (codeIdx >= 0) usedForPrice.add(codeIdx);
-      let priceIdx = findByHeader(HEADER_PATTERNS.price, usedForPrice, (h, i) => NON_RETAIL_PRICE_HEADER.test(h) || (stats[i] && stats[i].priceRatio === 0));
-      if (priceIdx === -1) priceIdx = findByHeader(HEADER_PATTERNS.price, usedForPrice, (h, i) => /vechi|old|старая/i.test(h) || (stats[i] && stats[i].priceRatio === 0));
+      const usedForPrice = new Set([nameIdx, tipIdx, codeIdx, barcodeIdx].filter(i => i >= 0));
+      let priceIdx = findByHeader(HEADER_PATTERNS.price, usedForPrice, (h, i) => NON_RETAIL_PRICE_HEADER.test(h) || (stats[i] && stats[i].posPriceRatio === 0));
+      if (priceIdx === -1) priceIdx = findByHeader(HEADER_PATTERNS.price, usedForPrice, (h, i) => NON_RETAIL_PRICE_HEADER.test(h) || (stats[i] && stats[i].priceRatio === 0));
+      if (priceIdx === -1) priceIdx = findByHeader(HEADER_PATTERNS.price, usedForPrice, (h, i) => /vechi|old|старая|de\s*cost|cost.*%/i.test(h) || (stats[i] && stats[i].priceRatio === 0));
       if (priceIdx === -1) {
-        const bp = stats.filter(s => !usedForPrice.has(s.c) && !s.isSequential && s.priceRatio >= 0.3)
-          .sort((a, b) => (b.mdlRatio - a.mdlRatio) || (b.decimalRatio - a.decimalRatio) || (b.priceRatio - a.priceRatio) || (a.c - b.c))[0];
+        const bp = stats.filter(s => !usedForPrice.has(s.c) && !s.isSequential && s.posPriceRatio >= 0.3)
+          .sort((a, b) => (b.mdlRatio - a.mdlRatio) || (b.decimalRatio - a.decimalRatio) || (b.posPriceRatio - a.posPriceRatio) || (a.c - b.c))[0];
         if (bp) priceIdx = bp.c;
         else {
-          const anyNum = stats.find(s => !usedForPrice.has(s.c) && s.priceRatio > 0);
+          const anyNum = stats.find(s => !usedForPrice.has(s.c) && s.posPriceRatio > 0);
           priceIdx = anyNum ? anyNum.c : (rows[0].length > 1 ? (nameIdx === 0 ? 1 : 0) : 0);
         }
       }
 
-      const claimed = new Set([nameIdx, priceIdx]);
-      if (codeIdx >= 0) claimed.add(codeIdx);
+      const claimed = new Set([nameIdx, priceIdx, tipIdx, codeIdx, barcodeIdx].filter(i => i >= 0));
       const oldPriceIdx = findByHeader(HEADER_PATTERNS.oldPrice, claimed); if (oldPriceIdx >= 0) claimed.add(oldPriceIdx);
       const packIdx = findByHeader(HEADER_PATTERNS.pack, claimed); if (packIdx >= 0) claimed.add(packIdx);
       const originIdx = findByHeader(HEADER_PATTERNS.origin, claimed); if (originIdx >= 0) claimed.add(originIdx);
       const branchIdx = findByHeader(HEADER_PATTERNS.branch, claimed); if (branchIdx >= 0) claimed.add(branchIdx);
       const copiesIdx = findByHeader(HEADER_PATTERNS.copies, claimed);
 
-      return { headerRowIdx, dataStartRow, nameIdx, priceIdx, oldPriceIdx, packIdx, originIdx, codeIdx, branchIdx, copiesIdx };
+      return { headerRowIdx, dataStartRow, tipIdx, nameIdx, priceIdx, oldPriceIdx, packIdx, originIdx, codeIdx, barcodeIdx, branchIdx, copiesIdx };
     }
+
+    let detectedTipIdx = -1;
 
     function showImportFeedback(msg, type = 'info') {
       const el = document.getElementById('import-feedback');
@@ -3045,8 +3098,16 @@
       parsedRows = rows;
       const colCount = rows[0].length;
       const detected = autoDetectMapping(rows);
+      detectedTipIdx = detected.tipIdx;
       const headerRow = detected.headerRowIdx >= 0 ? rows[detected.headerRowIdx] : null;
-      const sampleRow = rows[detected.dataStartRow] || rows[0];
+      // Pick first non-group product row as sample so preview shows real product values (not empty/group rows!)
+      let sampleRow = rows[detected.dataStartRow] || rows[0];
+      for (let r = detected.dataStartRow; r < rows.length; r++) {
+        if (!isGroupOrSummaryRow(rows[r], detected.tipIdx)) {
+          const p = parseNum(rows[r] && rows[r][detected.priceIdx]);
+          if (Number.isFinite(p) && p > 0) { sampleRow = rows[r]; break; }
+        }
+      }
 
       [
         ['map-name', detected.nameIdx, false],
@@ -3054,6 +3115,7 @@
         ['map-pack', detected.packIdx, true],
         ['map-old-price', detected.oldPriceIdx, true],
         ['map-code', detected.codeIdx, true],
+        ['map-barcode', detected.barcodeIdx, true],
         ['map-origin', detected.originIdx, true],
         ['map-branch', detected.branchIdx, true],
         ['map-copies', detected.copiesIdx, true]
@@ -3068,11 +3130,16 @@
         for (let i = 0; i < colCount; i++) {
           const opt = document.createElement('option');
           opt.value = String(i);
-          const hVal = headerRow && headerRow[i] ? String(headerRow[i]).trim() : '';
+          let hVal = headerRow && headerRow[i] ? String(headerRow[i]).trim() : '';
+          if (!hVal && i > 0 && headerRow && headerRow[i - 1] && (!rows[detected.dataStartRow] || !rows[detected.dataStartRow][i - 1])) {
+            hVal = String(headerRow[i - 1]).trim();
+          }
           let sVal = sampleRow && sampleRow[i] ? String(sampleRow[i]).trim() : '';
           if (!sVal) {
-            for (let r = detected.dataStartRow; r < Math.min(rows.length, detected.dataStartRow + 15); r++) {
-              if (rows[r] && rows[r][i] && String(rows[r][i]).trim()) { sVal = String(rows[r][i]).trim(); break; }
+            for (let r = detected.dataStartRow; r < Math.min(rows.length, detected.dataStartRow + 50); r++) {
+              if (!isGroupOrSummaryRow(rows[r], detected.tipIdx) && rows[r] && rows[r][i] && String(rows[r][i]).trim()) {
+                sVal = String(rows[r][i]).trim(); break;
+              }
             }
           }
           let label = colIndexToLetter(i);
@@ -3114,7 +3181,8 @@
           sheetSel.appendChild(opt);
           const det = autoDetectMapping(sh.rows);
           let valid = 0;
-          for (let r = det.dataStartRow; r < Math.min(sh.rows.length, det.dataStartRow + 50); r++) {
+          for (let r = det.dataStartRow; r < Math.min(sh.rows.length, det.dataStartRow + 100); r++) {
+            if (isGroupOrSummaryRow(sh.rows[r], det.tipIdx)) continue;
             const p = parseNum(sh.rows[r] && sh.rows[r][det.priceIdx]);
             if (Number.isFinite(p) && p > 0) valid++;
           }
@@ -3138,25 +3206,32 @@
       const packIdx = parseInt(document.getElementById('map-pack').value, 10);
       const originIdx = parseInt(document.getElementById('map-origin').value, 10);
       const codeIdx = parseInt(document.getElementById('map-code').value, 10);
+      const barcodeIdx = parseInt(document.getElementById('map-barcode').value, 10);
       const markup = parseFloat(document.getElementById('map-markup').value) || 0;
       const roundMode = document.getElementById('map-round').value;
       const autoOrigin = document.getElementById('map-auto-origin').checked;
 
       const warnEl = document.getElementById('mapping-warning');
-      const checkSample = parsedRows.slice(startRow, startRow + 10);
+      const nonGroupRows = [];
+      let skippedGroups = 0;
+      for (let i = startRow; i < parsedRows.length; i++) {
+        if (isGroupOrSummaryRow(parsedRows[i], detectedTipIdx)) { skippedGroups++; continue; }
+        nonGroupRows.push(parsedRows[i]);
+      }
+      const checkSample = nonGroupRows.slice(0, 25);
       const names = checkSample.map(r => String((r && r[nameIdx]) || '').trim()).filter(Boolean);
       const digitNames = names.filter(n => /^\d+([.,]\d+)?$/.test(n.replace(/\s+/g, '')));
-      const validPrices = checkSample.filter(r => { const n = parseNum(r && r[priceIdx]); return Number.isFinite(n) && n > 0; });
+      const validPrices = nonGroupRows.filter(r => { const n = parseNum(r && r[priceIdx]); return Number.isFinite(n) && n > 0; });
 
       if (names.length === 0) {
         warnEl.textContent = 'Atenție: coloana aleasă pentru „Denumire produs” este goală la rândurile selectate.';
         warnEl.classList.remove('hidden');
       } else if (digitNames.length >= Math.ceil(names.length * 0.6)) {
-        warnEl.textContent = `Atenție: coloana „Denumire produs” conține doar cifre (ex: ${digitNames[0]} — pare a fi Cod/Cod de bare). Selectează coloana cu numele produsului!`;
+        warnEl.textContent = `Atenție: coloana „Denumire produs” conține doar cifre (ex: ${digitNames[0]} — pare a fi Cod/Articol). Selectează coloana cu numele produsului!`;
         warnEl.classList.remove('hidden');
       } else if (validPrices.length === 0) {
         const sCell = checkSample.map(r => String((r && r[priceIdx]) || '').trim()).find(Boolean) || '(gol)';
-        warnEl.textContent = `Atenție: coloana aleasă pentru „Preț (${curr})” nu conține numere valide (găsit: „${sCell}”). Selectează coloana cu prețul în ${curr}!`;
+        warnEl.textContent = `Atenție: coloana aleasă pentru „Preț (${curr})” nu conține prețuri > 0 (găsit: „${sCell}”). Selectează coloana cu prețul în ${curr}!`;
         warnEl.classList.remove('hidden');
       } else {
         warnEl.classList.add('hidden');
@@ -3167,20 +3242,22 @@
       let autoOriginCount = 0;
       for (let i = startRow; i < parsedRows.length; i++) {
         const r = parsedRows[i];
+        if (isGroupOrSummaryRow(r, detectedTipIdx)) continue;
         const name = String((r && r[nameIdx]) || '').trim();
         const rawPrice = parseNum(r && r[priceIdx]);
         if (!name || !Number.isFinite(rawPrice) || rawPrice <= 0) continue;
         totalValid++;
         const code = codeIdx >= 0 ? String((r && r[codeIdx]) || '').trim() : '';
+        const barcode = barcodeIdx >= 0 ? String((r && r[barcodeIdx]) || '').trim() : '';
         const rawOrigin = originIdx >= 0 ? String((r && r[originIdx]) || '').trim() : '';
         const detected = autoOrigin
-          ? detectCountryOfOrigin({ code, name, rawOrigin })
+          ? detectCountryOfOrigin({ code: barcode || code, name, rawOrigin })
           : { country: rawOrigin, source: rawOrigin ? 'explicit' : 'none', detail: '' };
         if (detected.country && detected.source !== 'explicit') autoOriginCount++;
         if (previewItems.length < 3) {
           const packRaw = packIdx >= 0 ? parseInt(parseNum(r[packIdx]), 10) : 1;
           const unitPrice = applyRounding((rawPrice / (Number.isFinite(packRaw) && packRaw >= 1 ? packRaw : 1)) * (1 + markup / 100), roundMode);
-          previewItems.push({ name, unitPrice, code, origin: detected.country || state.settings.defaultOrigin || '', originDetail: detected.detail, isAuto: detected.source !== 'explicit' && detected.source !== 'none' });
+          previewItems.push({ name, unitPrice, code, barcode, origin: detected.country || state.settings.defaultOrigin || '', originDetail: detected.detail, isAuto: detected.source !== 'explicit' && detected.source !== 'none' });
         }
       }
 
@@ -3193,7 +3270,7 @@
         resBox.innerHTML = `
           <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:11px;font-weight:800;text-transform:uppercase;color:var(--bs-muted);margin-bottom:4px;">
             <span>Previzualizare etichete:</span>
-            <span style="color:#15803d;">${totalValid} produse${autoOriginCount > 0 ? ` • ${autoOriginCount} țări detectate auto` : ''}</span>
+            <span style="color:#15803d;">${totalValid} produse${skippedGroups > 0 ? ` (${skippedGroups} grupuri ignorate)` : ''}${autoOriginCount > 0 ? ` • ${autoOriginCount} țări auto` : ''}</span>
           </div>
           ${previewItems.map(it => `
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:3px 0;border-top:1px solid var(--bs-border);">
@@ -3201,6 +3278,7 @@
                 <div class="truncate" style="font-weight:700;">${escapeHtml(it.name)}</div>
                 <div style="font-size:10px;color:var(--bs-muted);display:flex;flex-wrap:wrap;gap:6px;">
                   ${it.code ? `<span class="mono">Art: ${escapeHtml(it.code)}</span>` : ''}
+                  ${it.barcode && it.barcode !== it.code ? `<span class="mono">Cod bare: ${escapeHtml(it.barcode)}</span>` : ''}
                   ${it.origin ? `<span>Țară: <strong style="color:${it.isAuto ? '#15803d' : 'inherit'};">${escapeHtml(it.origin)}</strong>${it.isAuto && it.originDetail ? ` (${escapeHtml(it.originDetail)})` : ''}</span>` : ''}
                 </div>
               </div>
@@ -3212,28 +3290,39 @@
         resBox.innerHTML = `<div style="color:#dc2626;font-weight:700;">Nu au fost găsite prețuri valide în coloana ${colIndexToLetter(priceIdx)}. Alege coloana corectă din „Preț (${escapeHtml(curr)})”.</div>`;
       }
 
-      renderMappingPreviewTable(startRow, { nameIdx, priceIdx, codeIdx, packIdx });
+      renderMappingPreviewTable(startRow, { nameIdx, priceIdx, codeIdx, barcodeIdx, packIdx });
     }
 
     function renderMappingPreviewTable(startRow, activeMap) {
       const container = document.getElementById('mapping-preview-table');
-      const sliceFrom = Math.max(0, startRow - 1);
-      const sample = parsedRows.slice(sliceFrom, sliceFrom + 5);
-      if (!sample.length) { container.innerHTML = ''; return; }
-      const cols = sample[0].length;
+      const previewRows = [];
+      if (startRow > 0 && parsedRows[startRow - 1]) previewRows.push({ abs: startRow - 1, row: parsedRows[startRow - 1], isHeader: true });
+      for (let i = startRow; i < parsedRows.length && previewRows.length < 5; i++) {
+        if (isGroupOrSummaryRow(parsedRows[i], detectedTipIdx)) continue;
+        previewRows.push({ abs: i, row: parsedRows[i], isHeader: false });
+      }
+      if (previewRows.length <= 1) {
+        const sliceFrom = Math.max(0, startRow - 1);
+        parsedRows.slice(sliceFrom, sliceFrom + 5).forEach((row, idx) => {
+          const abs = sliceFrom + idx;
+          if (!previewRows.some(x => x.abs === abs)) previewRows.push({ abs, row, isHeader: abs < startRow });
+        });
+      }
+      if (!previewRows.length) { container.innerHTML = ''; return; }
+      const cols = previewRows[0].row.length;
       const badge = (c) => {
         if (c === activeMap.nameIdx) return '<span class="col-pill" style="background:#d91e2a;">DENUMIRE</span>';
         if (c === activeMap.priceIdx) return '<span class="col-pill" style="background:#15803d;">PREȚ</span>';
-        if (c === activeMap.codeIdx) return '<span class="col-pill" style="background:#374151;">COD</span>';
+        if (c === activeMap.codeIdx) return '<span class="col-pill" style="background:#374151;">ARTICOL</span>';
+        if (c === activeMap.barcodeIdx) return '<span class="col-pill" style="background:#1d4ed8;">BARE</span>';
         if (c === activeMap.packIdx) return '<span class="col-pill" style="background:#d97706;">BUC</span>';
         return '';
       };
       let html = '<table class="preview-table"><thead><tr><th>#</th>';
       for (let c = 0; c < cols; c++) html += `<th class="mono">${colIndexToLetter(c)}${badge(c)}</th>`;
       html += '</tr></thead><tbody>';
-      sample.forEach((row, idx) => {
-        const abs = sliceFrom + idx;
-        html += `<tr style="${abs < startRow ? 'opacity:0.7;font-weight:700;' : ''}"><td class="mono" style="color:var(--bs-muted);">${abs + 1}</td>`;
+      previewRows.forEach(({ abs, row, isHeader }) => {
+        html += `<tr style="${isHeader ? 'opacity:0.7;font-weight:700;' : ''}"><td class="mono" style="color:var(--bs-muted);">${abs + 1}</td>`;
         for (let c = 0; c < cols; c++) html += `<td>${escapeHtml(row[c] || '')}</td>`;
         html += '</tr>';
       });
@@ -3299,6 +3388,7 @@
       const oldIdx = parseInt(document.getElementById('map-old-price').value, 10);
       const originIdx = parseInt(document.getElementById('map-origin').value, 10);
       const codeIdx = parseInt(document.getElementById('map-code').value, 10);
+      const barcodeIdx = parseInt(document.getElementById('map-barcode').value, 10);
       const branchIdx = parseInt(document.getElementById('map-branch').value, 10);
       const copiesIdx = parseInt(document.getElementById('map-copies').value, 10);
       const markup = parseFloat(document.getElementById('map-markup').value) || 0;
@@ -3310,6 +3400,7 @@
       let autoOriginCount = 0;
       for (let i = startRow; i < parsedRows.length; i++) {
         const r = parsedRows[i];
+        if (isGroupOrSummaryRow(r, detectedTipIdx)) continue;
         const name = String((r && r[nameIdx]) || '').trim();
         const rawPrice = parseNum(r && r[priceIdx]);
         if (!name || !Number.isFinite(rawPrice) || rawPrice <= 0) continue;
@@ -3319,10 +3410,11 @@
         if (!Number.isFinite(oldPrice) || oldPrice <= unitPrice) oldPrice = null;
         const copiesRaw = copiesIdx >= 0 ? parseInt(parseNum(r[copiesIdx]), 10) : 1;
         const code = codeIdx >= 0 ? String((r && r[codeIdx]) || '').trim() : '';
+        const barcode = barcodeIdx >= 0 ? String((r && r[barcodeIdx]) || '').trim() : '';
         const rawOrigin = originIdx >= 0 ? String((r && r[originIdx]) || '').trim() : '';
         let origin = rawOrigin;
         if (autoOrigin) {
-          const det = detectCountryOfOrigin({ code, name, rawOrigin });
+          const det = detectCountryOfOrigin({ code: barcode || code, name, rawOrigin });
           if (det.country) {
             origin = det.country;
             if (det.source !== 'explicit') autoOriginCount++;
@@ -3333,6 +3425,7 @@
           name, price: unitPrice, packQty: 1, oldPrice,
           origin,
           code,
+          barcode,
           copies: Number.isFinite(copiesRaw) && copiesRaw >= 1 ? Math.min(50, copiesRaw) : 1,
           style: 'inherit',
           branch: branchIdx >= 0 ? normalizeBranchValue(r[branchIdx]) : state.branchFilter,
@@ -3372,7 +3465,7 @@
       const q = (document.getElementById('search-input').value || '').trim().toLowerCase();
       return state.products.filter(p => {
         const matchBranch = state.branchFilter === 'both' || p.branch === 'both' || p.branch === state.branchFilter;
-        const matchQ = !q || p.name.toLowerCase().includes(q) || (p.code || '').toLowerCase().includes(q) || (p.origin || '').toLowerCase().includes(q);
+        const matchQ = !q || p.name.toLowerCase().includes(q) || (p.code || '').toLowerCase().includes(q) || (p.barcode || '').toLowerCase().includes(q) || (p.origin || '').toLowerCase().includes(q);
         return matchBranch && matchQ;
       });
     }
@@ -3405,7 +3498,8 @@
       const bannerRight = escapeHtml(s.storeName || 'BunicaShop');
       const unitText = escapeHtml(s.unitLabel || '1 BUC');
       const currText = escapeHtml(s.currency || 'MDL');
-      const articleVal = (product.code || '').trim();
+      const articleVal = (product.code || product.barcode || '').trim();
+      const barcodeVal = (product.barcode || product.code || '').trim();
       const originVal = (product.origin && product.origin.trim()) ? product.origin.trim() : (s.defaultOrigin || '');
       const companyVal = s.showCompany && s.companyName ? s.companyName.trim() : '';
       const addressRaw = s.showAddress ? getBranchAddressText(branchKey) : '';
@@ -3440,10 +3534,10 @@
             </div>
 
             <div class="classic-bottom">
-              ${s.showBarcode && articleVal ? `
+              ${s.showBarcode && barcodeVal ? `
                 <div class="classic-barcode-block">
-                  ${generateBarcodeSvg(articleVal)}
-                  <div class="classic-barcode-digits">${escapeHtml(articleVal)}</div>
+                  ${generateBarcodeSvg(barcodeVal)}
+                  <div class="classic-barcode-digits">${escapeHtml(barcodeVal)}</div>
                 </div>
               ` : ''}
               ${(companyVal || addressRaw) ? `
@@ -3507,7 +3601,7 @@
                 </span>
               ` : ''}
             </div>
-            ${s.showBarcode && articleVal ? `<div class="tag-barcode-wrap">${generateBarcodeSvg(articleVal)}</div>` : ''}
+            ${s.showBarcode && barcodeVal ? `<div class="tag-barcode-wrap">${generateBarcodeSvg(barcodeVal)}</div>` : ''}
           </div>
         </article>
       `;
@@ -3774,7 +3868,7 @@
         const cn = normalizeScanCode(c);
         return cn && (cn === norm || (stripped.length >= 4 && cn.replace(/^0+/, '') === stripped));
       };
-      const inList = state.products.find(p => matchesCode(p.code));
+      const inList = state.products.find(p => matchesCode(p.code) || matchesCode(p.barcode));
       if (inList) return { product: inList, catalogEntry: null };
       if (state.catalog && typeof state.catalog === 'object') {
         if (state.catalog[norm]) return { product: null, catalogEntry: state.catalog[norm] };
@@ -3811,6 +3905,7 @@
               <div style="font-size:11px;color:var(--bs-muted);display:flex;gap:6px;flex-wrap:wrap;">
                 <strong class="tabular" style="color:var(--bs-accent);">${formatted} ${curr}</strong>
                 ${p.code ? `<span class="mono">Art: ${escapeHtml(p.code)}</span>` : ''}
+                ${p.barcode && p.barcode !== p.code ? `<span class="mono">Bare: ${escapeHtml(p.barcode)}</span>` : ''}
                 ${p.origin ? `<span>• ${escapeHtml(p.origin)}</span>` : ''}
               </div>
             </div>
@@ -3862,8 +3957,9 @@
           price: catalogEntry.price,
           packQty: catalogEntry.packQty || 1,
           oldPrice: catalogEntry.oldPrice ?? null,
-          origin: catalogEntry.origin || detectCountryOfOrigin({ code: catalogEntry.code, name: catalogEntry.name }).country || '',
+          origin: catalogEntry.origin || detectCountryOfOrigin({ code: catalogEntry.barcode || catalogEntry.code, name: catalogEntry.name }).country || '',
           code: catalogEntry.code || code,
+          barcode: catalogEntry.barcode || '',
           copies: 1,
           style: catalogEntry.style || 'inherit',
           branch: state.branchFilter,
